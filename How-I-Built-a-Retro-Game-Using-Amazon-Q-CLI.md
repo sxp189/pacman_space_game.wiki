@@ -9,7 +9,7 @@ Once that was done, I explored the AWS Community forum, looking for some quick s
 Without having any folders open in VS Code, I opened a new chat and entered the following prompt and pressed enter on the keyboard:
 ``Create a game that features Pacman flying a spaceship. Include multiplication problems that the player must solve to earn bonus points.``
 
-As Amazon Q worked through this task, it required me to make approval decisions for situations like: allowing read-only tools outide the current workspace, creating a directory, etc. Amazon Q began by creating the main HTML for the game, followed by CSS before moving on to the JavaScript file. Upon encountering errors, Amazon Q undid changes and broke down the file creation into smaller parts. 
+As Amazon Q worked through this task, it required me to make approval decisions for situations like: allowing read-only tools outide the current workspace, creating a directory, etc. Amazon Q began by creating the main HTML for the game, followed by CSS before moving on to the JavaScript file. Upon encountering errors, Amazon Q undid changes and broke down the JavaScript file creation into smaller parts. 
 
 Within just minutes, the game was created and ready to play. The only problem was that I could not locate the directory containing the game files. So, I asked Amazon Q the following question:
 ``In the “mkdir -p pacman_space_game” step, where did you create the directory?``
