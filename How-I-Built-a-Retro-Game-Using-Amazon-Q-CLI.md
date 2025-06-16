@@ -18,7 +18,7 @@ After locating and showing me the directory under which the game files were crea
 
 Upon finishing the game development files a second time, Amazon Q informed me where the game files were located. I was able to locate it easily and test the game in my web browser.
 
-<insert screenshot>
+![Screenshot of player having 1 life left in the Pacman Space Adventure Game with a multiplication problem to solve.](https://github.com/sxp189/pacman_space_game/blob/main/pacman_space_game.png)
 
 ### Generating Documentation ###
 Using the /doc command, I asked Amazon Q to generate documentation for the Pacman Space Adventure game that was just built. This resulted in an error because I didn't have my directory open in VS Code. After opening the directory containing the game files, I was able to use the /doc command to generate a ReadMe file.
